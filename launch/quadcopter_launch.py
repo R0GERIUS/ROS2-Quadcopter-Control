@@ -5,7 +5,7 @@ from launch_ros.actions import Node
 
 
 def generate_launch_description():
-    # World fájl (ha máshol van, indításkor át tudod adni)
+    # World fájl
     world_arg = DeclareLaunchArgument(
         "world",
         default_value="quadcopter.sdf",
